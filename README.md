@@ -21,7 +21,7 @@ Michael Abrash | [Michael Abrash's Graphics Programming Black Book (Special Edit
 Shawn Holmes | [Focus On Mod Programming in Quake III Arena](https://amzn.to/45uSOSd) | Course Technology | 2002 | 304 | 193184156X | 978-1931841566
 David W. R. Rule | [The Art of Quake](https://amzn.to/3svH9E7) | Blurb | 2010 | 88 | 132068730X | 978-1320687317
 Erik Guilfoyle | [Quake 4 Mods For Dummies](https://amzn.to/44Bwq88) | Wiley | 2006 | 388 | 0470072601 | 978-0470072608
-
+Jason Brownlee | [Quake Archivist's Handbook](https://link.amazon/B0gBtwCdq) | Independent | 2026 | 257 | 8145775587 | 979-8145775587
 
 ## Quake Strategy Guides
 
