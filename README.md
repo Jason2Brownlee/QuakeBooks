@@ -22,6 +22,7 @@ Shawn Holmes | [Focus On Mod Programming in Quake III Arena](https://amzn.to/45u
 David W. R. Rule | [The Art of Quake](https://amzn.to/3svH9E7) | Blurb | 2010 | 88 | 132068730X | 978-1320687317
 Erik Guilfoyle | [Quake 4 Mods For Dummies](https://amzn.to/44Bwq88) | Wiley | 2006 | 388 | 0470072601 | 978-0470072608
 Jason Brownlee | [Quake Archivist's Handbook](https://link.amazon/B0gBtwCdq) | Independent | 2026 | 257 | 8145775587 | 979-8145775587
+Jason Brownlee | [How Quake Monsters Work](https://www.amazon.com/dp/B0HVJN5TLD) | Independent | 2026 | 522 | 8150838116 | 979-8150838116
 
 ## Quake Strategy Guides
 
@@ -39,9 +40,6 @@ Kip Ward and Mike Van Mantgem | Prima's Quake Strategy Guide Unauthorized (Russi
 Kip Ward, Mike Van Mantgem, and Alex Floyd | [Prima's Unauthorized Game Secrets: Quake for Nintendo 64](https://amzn.to/3OYRqQw) | Prima Games | 1998 | 112 | 0761512160 | 978-0761512165
 Craig Wessel | [Quake Authorized Strategy Guide: Nintendo 64](https://amzn.to/3sAcIg0) | Brady Publishing | 1998 | 117 | 1566867290 | 978-1566867290
 Roy Kimber and Andy McDermott | [Complete Solutions to Quake II and Quake](https://www.google.com/books/edition/Complete_Solutions_to_Quake_II_and_Quake/VTSIOwAACAAJ) | Paragon Publishing | 1999 | ? | ? | ?
-
-
-
 
 ## Quake II Strategy Guides
 
