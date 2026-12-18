@@ -11,6 +11,8 @@ List of **all books** on **all Quake games**.
 David Kushner | [Masters of Doom: How Two Guys Created an Empire and Transformed Pop Culture](https://amzn.to/3EhDEDJ) | Random House | 2004 | 368 | 9780812972153 | 978-0812972153
 David L. Craddock | [Rocket Jump: Quake and the Golden Age of First-Person Shooters](https://amzn.to/3YSo237) | Independent | 2019 | 395 | 1070183601 | 978-1070183602
 John Romero | [Doom Guy: Life in First Person](https://amzn.to/3QUT0FO) | Harry N. Abrams | 2023 | 384 | 141975811X | 978-1419758119
+Bitmap Books | [I'm Too Young To Die: The Ultimate Guide to First-Person Shooters 1992–2002](https://link.amazon/B0bN0TFtg) | Bitmap Books | 2025 | 424 | 1838019170 | 978-1838019174 |
+David L Craddock  | [Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade](https://link.amazon/B089m4v6o) | Press Start Press | 2026 | 500 | 8996560295 | 979-8996560295 |
 
 ## Technical Books
 
