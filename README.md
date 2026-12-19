@@ -142,6 +142,8 @@ Hector Villena Cazorla | Multiple Potential Fields in Quake 2 Multiplayer | Mast
 ![Masters of Doom: How Two Guys Created an Empire and Transformed Pop Culture](covers/masters_of_doom.jpg)
 ![Rocket Jump: Quake and the Golden Age of First-Person Shooters](covers/rocket_jump.jpg)
 ![Doom Guy: Life in First Person](covers/doom_guy.jpg)
+![I’m Too Young To Die: The Ultimate Guide to First-Person Shooters 1992–2002](covers/im-too-young-to-die.png)
+![Knee-Deep in the ‘90s: The First-Person Shooters That Defined a Decade](covers/knee-deep-in-the-90s.png)
 
 ### Technical Books
 
@@ -150,6 +152,8 @@ Hector Villena Cazorla | Multiple Potential Fields in Quake 2 Multiplayer | Mast
 ![Focus On Mod Programming in Quake III Arena](covers/focus_on_mod_programming_in_quake_iii_arena.jpg)
 ![The Art of Quake](covers/the_art_of_quake.jpg)
 ![Quake 4 Mods For Dummies](covers/quake_4_mods_for_dummies.jpg)
+![The Quake Archivist's Handbook](covers/the-quake-archivists-handbook.png)
+![How Quake Monsters Work](covers/how-quake-monsters-work.png)
 
 ### Quake Strategy Guides
 
