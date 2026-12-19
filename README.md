@@ -25,6 +25,7 @@ David W. R. Rule | [The Art of Quake](https://amzn.to/3svH9E7) | Blurb | 2010 | 
 Erik Guilfoyle | [Quake 4 Mods For Dummies](https://amzn.to/44Bwq88) | Wiley | 2006 | 388 | 0470072601 | 978-0470072608
 Jason Brownlee | [Quake Archivist's Handbook](https://link.amazon/B0gBtwCdq) | Independent | 2026 | 257 | 8145775587 | 979-8145775587
 Jason Brownlee | [How Quake Monsters Work](https://www.amazon.com/dp/B0HVJN5TLD) | Independent | 2026 | 522 | 8150838116 | 979-8150838116
+Fabien Sanglard | Game Engine Black Book: Quake | Plomb Publishing | 2027 | 720 | tbd | tbd |
 
 ## Quake Strategy Guides
 
@@ -154,6 +155,7 @@ Hector Villena Cazorla | Multiple Potential Fields in Quake 2 Multiplayer | Mast
 ![Quake 4 Mods For Dummies](covers/quake_4_mods_for_dummies.jpg)
 ![The Quake Archivist's Handbook](covers/the-quake-archivists-handbook.png)
 ![How Quake Monsters Work](covers/how-quake-monsters-work.png)
+![Game Engine Black Book: Quake](covers/game-engine-black-book-quake.png)
 
 ### Quake Strategy Guides
 
